@@ -10,5 +10,5 @@ ____
 
 This is a developers wiki for Mists of Eternal Rome (MER) project.
 
-_English tabke of contents_
+_English table of contents_
 > Architecture
