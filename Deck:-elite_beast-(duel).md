@@ -3,10 +3,4 @@
 Style: [[beast | Стили боя (дуэль)]]   
 N of cards: 22
 
-initiative x2  
-gnaw x4   
-savage_force x4  
-frenzy x4   
-great_move x4  
-great_block x3  
-critical_hit x1    
+{'initiative': 2, 'critical_hit': 1, 'gnaw': 4, 'great_move': 4, 'great_block': 3, 'savage_force': 4, 'frenzy': 4}, 
