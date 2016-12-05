@@ -1,4 +1,4 @@
-[[Deck | Колода (дуэль)]] for armed [[duel | Дуэльная боевая система]] combatants with [[combat skill | Навыки]] level 2.
+[[Deck | Колода (дуэль)]] for armed [[duel | Дуэльная боевая система]] combatants with [[combat skill | Навыки]] level 3.
 
 Style: [[breter | Стили боя (дуэль)]]   
 N of cards: 22
