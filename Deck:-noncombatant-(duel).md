@@ -10,7 +10,7 @@ outsmart x1
 initiative x1  
 fatigue x1   
 bite x4  
-kick x4  
-dodge x4   
-caution x4    
+punch x4
+recoil x4   
+deep_breath x4    
       
