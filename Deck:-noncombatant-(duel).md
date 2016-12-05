@@ -3,14 +3,4 @@ Basic [[deck | Колода (дуэль)]] for unarmed [[duel | Дуэльная
 Style: [[Any | Стили боя (дуэль)]]   
 N of cards: 22
 
-clinch x1  
-hit-n-run x1  
-rage x1   
-outsmart x1  
-initiative x1  
-fatigue x1   
-bite x4  
-punch x4  
-recoil x4   
-deep_breath x4    
-      
+Code: {'clinch': 1, 'hit_n_run': 1, 'rage': 1, 'outsmart': 1, 'initiative': 1, 'fatigue': 1, 'bite': 4, 'punch': 4, 'recoil': 4, 'recoil': 4, 'deep_breath': 4},       
