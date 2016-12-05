@@ -4,7 +4,7 @@ Style: [[beast | Стили боя (дуэль)]]
 N of cards: 22
 
 initiative x2  
-vicious_bite x4 
+vicious_bite x4   
 rend x4  
 gnaw x4   
 dodge x4  
