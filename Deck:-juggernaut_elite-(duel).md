@@ -9,5 +9,5 @@ great_strike x4
 great_move x3   
 great_block x3  
 battering_strike x4   
-rampage x4
+rampage x4  
 critical_hit x1
