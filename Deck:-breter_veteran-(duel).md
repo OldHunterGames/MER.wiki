@@ -3,11 +3,4 @@
 Style: [[breter | Стили боя (дуэль)]]   
 N of cards: 22
 
-hit-n-run x1  
-rage x1   
-outsmart x2  
-initiative x2  
-tricky_strike x4  
-tricky_block x4   
-follow_up x4
-flurry x4   
+ {'hit_n_run': 1, 'rage': 1, 'initiative': 2, 'outsmart': 2, 'tricky_strike': 4, 'flurry': 4, 'tricky_block': 4, 'follow_up': 4},
