@@ -1,4 +1,4 @@
-Basic [[Deck | Колода (дуэль)]] for [[duel | Дуэльная боевая система]] combatants with beast [[combat style | Стили боя (дуэль)]].
+Basic [[deck | Колода (дуэль)]] for [[duel | Дуэльная боевая система]] combatants with beast [[combat style | Стили боя (дуэль)]].
 
 Style: [[beast | Стили боя (дуэль)]]   
 N of cards: 22
