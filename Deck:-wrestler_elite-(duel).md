@@ -9,5 +9,5 @@ great_strike x2
 great_block x2  
 grapple x4  
 lock x4  
-slam x4
+slam x4  
 critical_strike x1  
