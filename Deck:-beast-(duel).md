@@ -3,9 +3,4 @@ Basic [[deck | Колода (дуэль)]] for [[duel | Дуэльная бое�
 Style: [[beast | Стили боя (дуэль)]]   
 N of cards: 22
 
-initiative x2  
-vicious_bite x4   
-rend x4  
-gnaw x4   
-dodge x4  
-caution x4  
+ {'initiative': 2, 'vicious_bite': 4, 'rend': 4, 'gnaw': 4, 'dodge': 4, 'caution': 4},
