@@ -13,7 +13,7 @@ fatigue x1
 desperate strike x4   
 desperate move x4   
 desperate block x4   
-kick x4
+kick x4  
 dodge x4   
-caution x4 
+caution x4  
 
