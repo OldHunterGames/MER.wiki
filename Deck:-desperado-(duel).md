@@ -3,16 +3,6 @@ Basic [[deck | Колода (дуэль)]] for a [[duel | Дуэльная бо�
 Style: [[desperado | Стили боя (дуэль)]]   
 N of cards: 24
 
-clinch x1  
-hit-n-run x1  
-rage x1   
-outsmart x1  
-initiative x1  
-fatigue x1  
-desperate strike x3   
-desperate move x3   
-desperate block x3   
-kick x3  
-dodge x3   
-caution x3  
+Code: {'clinch': 1, 'hit_n_run': 1, 'rage': 1, 'outsmart': 1, 'initiative': 1, 'fatigue': 1, 'desperate_strike': 3, 'desperate_move': 3, 'desperate_block': 3, 'kick': 3, 'dodge': 3, 'caution': 3}, 
+
 
