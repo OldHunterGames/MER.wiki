@@ -1,4 +1,4 @@
-Basic [[deck | Колода]] for a [[duel | Дуэльная боевая система]] participant.
+Basic [[deck | Колода (дуэль)]] for a [[duel | Дуэльная боевая система]] participant.
 
 Style: any
 N of cards: 31
