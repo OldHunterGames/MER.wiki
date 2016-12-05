@@ -7,7 +7,7 @@ hit-n-run x1
 rage x1   
 outsmart x2  
 initiative x2  
-strike x4  
-move x4  
-block x4   
+tricky_strike x4  
+tricky_block x4   
 follow_up x4
+flurry x4   
