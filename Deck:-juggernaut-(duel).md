@@ -3,11 +3,5 @@
 Style: [[juggernaut | Стили боя (дуэль)]]   
 N of cards: 22
 
-clinch x1  
-rage x1   
-outsmart x2  
-initiative x2  
-strike x4  
-move x4   
-block x4  
-battering strikes x4   
+ {'clinch': 1, 'rage': 1, 'outsmart': 2, 'initiative': 2, 'strike': 4, 'move': 4, 'block': 4, 'battering_strike': 4},
+ 
