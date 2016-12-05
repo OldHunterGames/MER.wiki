@@ -3,9 +3,4 @@
 Style: [[beast | Стили боя (дуэль)]]   
 N of cards: 22
 
-initiative x2  
-gnaw x4  
-savage_force x4   
-frenzy x4   
-tricky_move x4  
-tricky_block x4  
+ {'initiative': 2, 'gnaw': 4, 'tricky_move': 4, 'tricky_block': 4, 'savage_force': 4, 'frenzy': 4},
