@@ -3,13 +3,4 @@
 Style: [[wrestler | Стили боя (дуэль)]]   
 N of cards: 22
 
-clinch x1  
-hit-n-run x1  
-rage x1   
-outsmart x1  
-initiative x1  
-fatigue x1   
-punch x4  
-kick x4  
-dodge x4   
-caution x4    
+{'clinch': 1, 'hit_n_run': 1, 'rage': 1, 'outsmart': 1, 'initiative': 1, 'fatigue': 1, 'kick': 4, 'punch': 4, 'dodge': 4, 'caution': 4},  
