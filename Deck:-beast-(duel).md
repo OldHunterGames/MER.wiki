@@ -7,5 +7,5 @@ initiative x2
 vicious_bite x4 
 rend x4  
 gnaw x4   
-dodge x4
+dodge x4  
 caution x4  
