@@ -1,6 +1,6 @@
 Basic [[deck | Колода (дуэль)]] for a [[duel | Дуэльная боевая система]] participant.
 
-Style: [[desperado | Стиль боя (дуэль)]]   
+Style: [[desperado | Стили боя (дуэль)]]   
 N of cards: 24
 
 clinch x1  
