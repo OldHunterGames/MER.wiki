@@ -3,13 +3,5 @@
 Style: [[rookie | Стили боя (дуэль)]]   
 N of cards: 22
 
-clinch x1  
-hit-n-run x1  
-rage x1   
-outsmart x2  
-initiative x2  
-fatigue x2   
-kick x1   
-simple_strike x4  
-simple_move x4   
-simple_block x4   
+{'clinch': 1, 'hit_n_run': 1, 'rage': 1, 'outsmart': 2, 'initiative': 2, 'fatigue': 2, 'kick': 1, 'simple_strike': 4, 'simple_move': 4, 'simple_block': 4},
+
