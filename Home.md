@@ -9,6 +9,7 @@ _Русское оглавление_
 > [[Движки ядра]]  
 > [[Дополнительные движки]]   
 > [[Внешние миры]]  
+> [[Настройки]]
 ____
 
 This is a developers wiki for Mists of Eternal Rome (MER) project.
