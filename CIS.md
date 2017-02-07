@@ -22,7 +22,7 @@ Anna "Mayor of Slums" is a mature human female, neutral (plain close associate) 
 Anna originates from a Transvaal, post-apocalyptic world. Anna was born from a slave mother, raised as a forced labor and became a talented miner eventually.    
 Anna has a brawny constitution and emaciated figure. Her appearance is wild. Her voice is strong. Anna have a greasy hair and bears a battle-scars on her skin.   
 Anna armed with a lethal weapon and a shield. She wears a hard armor.    
-She is smart. Anna is ignorant. Her personal quirks is: hates pain, gourmet, sensual, dominant, sybarite, modest, introvert.        
+She is smart. Anna is ignorant. Hates pain. Gourmet. Sensual. Dominant. Sybarite. Modest. Introvert.        
 
 Stats:
 (в два столбца)
