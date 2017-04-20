@@ -26,8 +26,8 @@ Character Information Screen (CIS) - экран на котором суммир
 Чтобы игроку было удобнее воспринимать информацию о персонаже, мы структурирем её в виде комплекстного описания, а не просто списка особенностей персонажа.
 Описание структурировано в следующий вид:
 
-Anna "Mayor of Slums" is a mature human female, neutral (plain close associate) towards you. She behaves as a Conformal Reasonable and Good person and her sexuality is a vanilla lesbian. Anna owes you a favor.
-Anna originates from a Transvaal, post-apocalyptic world. Anna was born from a slave mother, raised as a forced labor and became a talented miner eventually.    
+Anna "Mayor of Slums" is a mature human female, amiable (formal admirer) towards you. She behaves as a Conformal Reasonable and Good person and her sexuality is a vanilla lesbian. She is moderately attractive to you. She thinks you are nice. Anna owes you a favor.
+Anna originates from a post-apocalyptic world, described here. Anna was born from a slave mother, raised as a forced labor and became a talented miner eventually.    
 Anna has a brawny constitution and emaciated figure. Her appearance is wild. Her voice is strong. Anna have a greasy hair and bears a battle-scars on her skin. Her breasts are big and perky. She have a juicy and reasonably tight pussy. Her asshole is loose.   
 ??Anna armed with a lethal weapon and a shield. She wears a hard armor.    
 She is smart. Anna is ignorant. Hates pain. Gourmet. Sensual. Dominant. Sybarite. Modest. Introvert.        
