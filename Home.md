@@ -3,4 +3,4 @@
 
 Этот справочник устарел. Не пользуйтесь им.
 
-This is a developers wiki is outdated. Do not use it.
+This developers wiki is outdated. Do not use it.
